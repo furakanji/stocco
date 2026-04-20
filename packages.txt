@@ -1,3 +1,6 @@
 libxml2-dev
 libxslt-dev
 python3-lxml
+zlib1g-dev
+libjpeg-dev
+libfreetype6-dev
